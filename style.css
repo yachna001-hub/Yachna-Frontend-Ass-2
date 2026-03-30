@@ -1,0 +1,61 @@
+
+body {
+    background: linear-gradient(135deg, #74ebd5, #4967ed);
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Input */
+#inputBox {
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    margin-right: 10px;
+}
+
+/* Button */
+button {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background: #4facfe;
+    color: white;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+/* Cards */
+.card {
+    margin-top: 20px;
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+
+.card-header {
+    background: #1f71b8;   /* Change this color */
+    color: white;
+    font-weight: bold;
+    border-top-left-radius: 400px;
+    border-top-right-radius: 20px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Layout fix */
+.row {
+    justify-content: center;
+}
+
+.card-body p {
+    margin: 5px 0;
+}
